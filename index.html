@@ -1,1 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Um blog pessoal sobre tecnologia, criatividade, interesses e aprendizado.">
+    <title>Meu Espaço Digital | Blog da Marcola </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="cabecalho-conteudo">
+            <p class="identidade">MEU ESPAÇO DIGITAL</p>
+            <h1>Meu blog</h1>
+            <p class="subtitulo">Um pouco sobre minhas ideias, meus interesses e tudo que estou aprendendo.</p>
+        </div>
+    </header>
+
+    <main class="conteudo-principal">
+        <section class="apresentacao" aria-labelledby="titulo-apresentacao">
+            <h2 id="titulo-apresentacao">Bem-vindo(a) ao meu espaço!</h2>
+            <p>
+                Este é um cantinho para compartilhar um pouco sobre mim,
+                meus interesses e minhas descobertas. Também vou falar sobre
+                tecnologia e programação, assuntos que estou aprendendo e explorando.
+            </p>
+        </section>
+
+        <!-- Cada article representa uma publicação independente do blog. -->
+        <section class="publicacoes" aria-label="Publicações do blog">
+
+            <article class="post post-horizontal">
+                <img
+                    class="imagem-post"
+                    src="aprendizado.jpg"
+                    alt="Imagem digital com conexões luminosas, representando tecnologia e criatividade."
+                >
+
+                <div class="post-conteudo">
+                    <span class="categoria">TECNOLOGIA</span>
+                    <h2>Meu primeiro post</h2>
+                    <p class="autor">Por: marcão</p>
+                    <p>
+                        Olá! Este é meu primeiro post. Estou começando a explorar
+                        o desenvolvimento de páginas para a internet e descobrindo
+                        como HTML, CSS e JavaScript trabalham juntos para transformar
+                        ideias em páginas interativas.
+                    </p>
+                    <p>
+                        Quero usar este espaço para registrar aprendizados,
+                        compartilhar descobertas e continuar desenvolvendo
+                        minhas habilidades.
+                    </p>
+
+                    <div class="reacoes" aria-label="Reações ao primeiro post">
+                        <button class="reacao" type="button" aria-pressed="false" aria-label="Curtir primeiro post">
+                            ❤️ <span class="contador">0</span>
+                        </button>
+                        <button class="reacao" type="button" aria-pressed="false" aria-label="Amei primeiro post">
+                            ⭐ <span class="contador">0</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="post post-horizontal">
+                <img
+                    class="imagem-post"
+                    src="inspiracoes.jpg"
+                    alt="Representação visual de conexões digitais e inovação."
+                >
+
+                <div class="post-conteudo">
+                    <span class="categoria">APRENDIZADO</span>
+                    <h2>Aprender também é experimentar</h2>
+                    <p class="autor">Por: Marcão</p>
+                    <p>
+                        Nem sempre a gente entende tudo de primeira, e faz parte.
+                        Quando estudo algo novo, gosto de testar possibilidades,
+                        observar o resultado e tentar de outro jeito quando necessário.
+                    </p>
+                    <p>
+                        Foi assim que comecei a entender melhor a estrutura de uma
+                        página, a personalização com CSS e as interações com JavaScript.
+                    </p>
+
+                    <div class="reacoes" aria-label="Reações ao segundo post">
+                        <button class="reacao" type="button" aria-pressed="false" aria-label="Curtir segundo post">
+                            💜 <span class="contador">0</span>
+                        </button>
+                        <button class="reacao" type="button" aria-pressed="false" aria-label="Amei segundo post">
+                            🚀 <span class="contador">0</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Este post usa uma organização diferente dos anteriores para experimentar outra estrutura HTML. -->
+            <article class="post post-diferente">
+                <div class="post-diferente-topo">
+                    <span class="categoria">UM POUCO SOBRE MIM</span>
+                    <h2>Coisas que me inspiram</h2>
+                    <p class="autor">Por: Marjorie</p>
+                    <p>
+                        Existem muitas coisas que despertam minha curiosidade
+                        e me motivam a aprender. Gosto de explorar novas ideias,
+                        conhecer lugares e descobrir diferentes formas de expressão.
+                    </p>
+                </div>
+
+                <div class="interesses">
+                    <h3>Alguns dos meus interesses</h3>
+                    <ul>
+                        <li>🎬 Cinema e atuação</li>
+                        <li>💻 Tecnologia e programação</li>
+                        <li>🌍 Idiomas e novas culturas</li>
+                        <li>📚 Conhecimento e criatividade</li>
+                    </ul>
+                </div>
+
+                <blockquote>
+                    Aprender coisas novas também é uma forma de descobrir
+                    novas possibilidades.
+                </blockquote>
+
+                <div class="reacoes" aria-label="Reações ao terceiro post">
+                    <button class="reacao" type="button" aria-pressed="false" aria-label="Curtir terceiro post">
+                        💖 <span class="contador">0</span>
+                    </button>
+                    <button class="reacao" type="button" aria-pressed="false" aria-label="Amei terceiro post">
+                        ✨ <span class="contador">0</span>
+                    </button>
+                    <button class="reacao" type="button" aria-pressed="false" aria-label="Apoiar terceiro post">
+                        🙌 <span class="contador">0</span>
+                    </button>
+                </div>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
 
